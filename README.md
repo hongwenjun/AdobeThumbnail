@@ -11,9 +11,9 @@
 
 
 ## AdobeThumbnail 软件下载
-- [GuiAdobeThumbnail.7z](https://262235.xyz/GuiAdobeThumbnail.7z) 
+- [GuiAdobeThumbnail.zip](https://github.com/hongwenjun/AdobeThumbnail/releases) 
 
-[![1.png][2]](https://262235.xyz/GuiAdobeThumbnail.7z)
+[![1.png][2]](https://github.com/hongwenjun/AdobeThumbnail/releases)
 
 ### 安装方法
 - 1.解压软件，先把GuiAdobeThumbnail放电脑适当目录
